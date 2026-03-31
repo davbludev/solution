@@ -1,0 +1,12 @@
+{
+  "name": "solution",
+  "version": "1.0.0",
+  "description": "Asked to complete challenge",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node ./app/main.js",
+    "test": "node --test ./test/**/*.test.js"
+  }
+}
